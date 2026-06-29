@@ -1,0 +1,19 @@
+---
+title: ""
+page-layout: full
+---
+
+:::{.hero}
+# Dhruv Singh
+
+::: {.subtitle}
+Data · Writing · NYC
+:::
+
+Hey — I'm Dhruv. I work at the intersection of data and storytelling.
+This site is where I share projects, essays, and whatever I'm thinking about.
+
+[Read the blog →](blog.qmd){.btn .btn-primary}
+&nbsp;&nbsp;
+[About me →](about.qmd){.btn .btn-outline-secondary}
+:::

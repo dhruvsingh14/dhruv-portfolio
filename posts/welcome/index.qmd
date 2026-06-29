@@ -1,0 +1,19 @@
+---
+title: "Welcome"
+description: "First post — why I'm writing and what this site is for."
+author: "Dhruv Singh"
+date: "2026-06-29"
+categories: [meta]
+---
+
+This is the first post on a site I've been meaning to build for a while.
+
+<!--
+Write a few sentences about what you plan to use this space for.
+What topics? What's the rough cadence? Why now?
+Keep it short — a welcome post is a promise, not a manifesto.
+-->
+
+I'll be writing about [topics here]. Posts will be occasional — when I have something worth saying.
+
+More soon.

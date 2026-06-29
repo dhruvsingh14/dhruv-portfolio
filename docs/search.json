@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "This is the first post on a site I’ve been meaning to build for a while.\n\nI’ll be writing about [topics here]. Posts will be occasional — when I have something worth saying.\nMore soon."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome\n\n\n\nmeta\n\n\n\nFirst post — why I’m writing and what this site is for.\n\n\n\n\n\nJun 29, 2026\n\n\nDhruv Singh\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Dhruv Singh, based in New York City.\n\nI’m currently working on [something interesting]. Before that, I studied [field] at [school].\nOutside of work I’m interested in [interests].\n\nGet in touch\n\nEmail: your@email.com\nGitHub: github.com/dhruvsingh14\nLinkedIn: linkedin.com/in/dhruvsingh"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dhruv Singh",
+    "section": "",
+    "text": "Dhruv Singh\n\nData · Writing · NYC\n\nHey — I’m Dhruv. I work at the intersection of data and storytelling. This site is where I share projects, essays, and whatever I’m thinking about.\nRead the blog →    About me →"
+  }
+]

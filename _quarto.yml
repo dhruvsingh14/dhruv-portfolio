@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dhruv Singh"
+  description: "Portfolio & Blog — data, writing, and ideas from NYC."
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/dhruvsingh14
+      - icon: linkedin
+        href: https://linkedin.com/in/dhruvsingh
+  page-footer:
+    center: "© 2026 Dhruv Singh · [dhruvsinghnyc.com](https://dhruvsinghnyc.com)"
+    background: secondary
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    link-external-newwindow: true

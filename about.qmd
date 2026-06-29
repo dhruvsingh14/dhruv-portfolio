@@ -1,0 +1,22 @@
+---
+title: "About"
+---
+
+I'm Dhruv Singh, based in New York City.
+
+<!--
+Fill this in however you like — background, current work, interests.
+A few sentences is enough to start.
+-->
+
+I'm currently working on [something interesting]. Before that, I studied [field] at [school].
+
+Outside of work I'm interested in [interests].
+
+---
+
+**Get in touch**
+
+- Email: [your@email.com](mailto:your@email.com)
+- GitHub: [github.com/dhruvsingh14](https://github.com/dhruvsingh14)
+- LinkedIn: [linkedin.com/in/dhruvsingh](https://linkedin.com/in/dhruvsingh)
